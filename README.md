@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Antonio Brito 👋
 
-<!--
-**TonioRique/TonioRique** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mobile & Frontend Developer from Brazil, building digital banking products with **React Native** and **React**.
 
-Here are some ideas to get you started:
+- 🏦 At [Topaz](https://www.topaz.com.br) (Stefanini Group), I build the front end of the Open Finance flow, a micro app inside a super app built on a micro-frontend architecture.
+- 🌎 I've built onboarding and first-use flows for one of Argentina's largest banks and worked on front-end projects for banks in Brazil, working daily in Spanish with international teams.
+- 🎨 I also design: UI/UX in Figma and Adobe XD, from e-commerce interfaces to conversion-rate experiments.
+- 🛒 Before mobile, I built websites, e-commerce stores and blogs for clients such as EBANX, Nubank and Melhor Envio at Media.Monks.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech
+
+`React Native` · `React` · `JavaScript` · `HTML` · `CSS` · `Figma` · `Git`
+
+### Currently working on
+
+Frontend projects focused on interactive UI, SVG/Canvas and tested, verifiable interfaces.
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/antoniohbrito/) · antonioh.brito12@gmail.com
